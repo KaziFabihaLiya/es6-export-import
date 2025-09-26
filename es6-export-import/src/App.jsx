@@ -10,7 +10,7 @@ function App() {
   const difference = diff(2, 4);
   const goonfol = mult(2,3);
   const bhag = div(6,2)
-  console.log(sum, bhag, goonfol, diff)
+  console.log(sum, bhag, goonfol, difference)
   return (
     <>
       <div>
